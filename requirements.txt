@@ -1,0 +1,8 @@
+# TalentScout Hiring Assistant — Dependencies
+# Install with: pip install -r requirements.txt
+
+streamlit
+python-dotenv
+groq
+textblob
+cryptography
